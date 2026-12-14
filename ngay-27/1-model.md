@@ -1,31 +1,29 @@
-# Trạm 1 · Chốt mô hình và lấy bộ chỉ số
-
-Cách làm: [docs/03](../docs/03-tram-1-mo-hinh.md). Trả lời theo **thực tế hôm nay**, không theo kế hoạch năm sau. Giữ nguyên chữ trước dấu `:` để script đọc được.
+# Trạm 1 · Harbor Docs
 
 ## Ba câu hỏi
 
-- Ai trả tiền: <!-- TODO: ai ký séc, ai bấm thanh toán HÔM NAY? Một cá nhân, một doanh nghiệp, hay một đối tác chia doanh thu? -->
-- Ai dùng: <!-- TODO: ai mở sản phẩm hằng ngày, hằng tuần? Có phải cùng người trả tiền không? -->
-- Chạm người dùng cuối: <!-- TODO: có bên trung gian không? Có thì bạn chạm người dùng cuối qua bề mặt cụ thể nào (app, cuộc gọi, dữ liệu, thương hiệu)? Không có trung gian thì ghi "Không có trung gian" và vì sao -->
+- Ai trả tiền: Doanh nghiệp ký hợp đồng năm theo số ghế, giá 120.000 đ/ghế/tháng.
+- Ai dùng: Nhân viên của doanh nghiệp dùng sản phẩm để tạo và chia sẻ biên bản họp.
+- Chạm người dùng cuối: Harbor Docs chạm trực tiếp nhân viên qua ứng dụng biên bản được doanh nghiệp cấp ghế; không có nền tảng phân phối ăn chia.
 
 ## Câu chốt loại
 
-- Loại: <!-- TODO: chọn MỘT: B2C / B2B / B2B2C -->
-- Câu chốt: <!-- TODO: một câu có "vì". Mẫu: "Chúng tôi là B2B2C vì tiền đến từ [X], người dùng thật là khách của [X], và chúng tôi chạm được họ qua [bề mặt cụ thể]." -->
+- Loại: B2B
+- Câu chốt: Harbor Docs là B2B vì doanh nghiệp trả tiền theo hợp đồng, nhân viên dùng app trực tiếp và không có một đối tác trung gian đứng giữa Harbor Docs với người dùng.
 
 ## Bộ chỉ số của mô hình: đo được hay chưa
 
-Chép **mọi** chỉ số trong slide "Bộ chỉ số B2C / B2B / B2B2C" của deck Day 27 (trên LMS), đúng bộ của loại bạn vừa chốt. Thêm dòng nếu cần. Cột "Trạng thái" chỉ dùng một trong ba cụm:
-
-- `Đo được hôm nay`: cột 3 ghi số nằm ở đâu (bảng nào, báo cáo nào, Khối 1 hay Khối 2);
-- `Chưa đo được, làm được trong 2 tuần`: cột 3 ghi cần gì;
-- `Chưa biết cách đo`: cột 3 ghi vì sao. Ô này ghi thật, không giấu.
+Danh mục B2B vận hành dưới đây tổng hợp từ tình huống và hướng dẫn repo; chưa đối chiếu được bộ đầy đủ trên deck LMS.
 
 | Chỉ số | Trạng thái | Số nằm ở đâu / cần gì để đo |
 |---|---|---|
-| <!-- TODO: tên chỉ số trong deck --> | <!-- TODO --> | <!-- TODO --> |
-| | | |
-| | | |
-| | | |
-| | | |
-| | | |
+| L1 · Thời gian tới giá trị đầu tiên | Chưa đo được, làm được trong 2 tuần | Ghép timestamp kickoff trong CRM với sự kiện chia sẻ biên bản thật. |
+| L2 · Kích hoạt pilot và mức dùng ghế | Chưa đo được, làm được trong 2 tuần | CRM + log biên bản; ghi riêng số ghế active trên số ghế trả phí. |
+| O1 · Chi phí AI | Đo được hôm nay | Khối 1 cho mốc kinh tế đơn vị; vận hành lấy chi phí token/âm thanh và ghép log ghế. |
+| O2 · Công triển khai | Đo được hôm nay | Khối 1 có 24 giờ và 12 triệu đ/khách; thực tế dùng timesheet. |
+| O3 · Chu kỳ bán | Đo được hôm nay | Khối 1 có bình quân 14 tuần; cập nhật từ CRM cơ hội ký mới. |
+| CAC | Đo được hôm nay | Khối 1 có 35 triệu đ/khách; thực tế đối soát CRM và chi phí bán. |
+| Tỷ lệ pilot sang hợp đồng | Chưa đo được, làm được trong 2 tuần | Nối lịch sử pilot đã đóng với cơ hội ký hợp đồng; giữ riêng pilot chưa kết thúc. |
+| ACV và lãi gộp | Đo được hôm nay | Giá và số ghế điển hình trong Khối 1 cho ACV quy đổi và lãi gộp giản lược. |
+| G1 · Hoàn vốn CAC + triển khai | Đo được hôm nay | Suy từ giá, ghế, AI, CAC và triển khai trong Khối 1. |
+| Logo retention / NRR theo năm | Chưa biết cách đo | Chưa biết đã có cohort đủ một chu kỳ gia hạn không; cần lịch sử hợp đồng, hủy và tăng/giảm ghế theo khách. |
