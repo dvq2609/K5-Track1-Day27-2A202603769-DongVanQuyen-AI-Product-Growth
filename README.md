@@ -96,10 +96,10 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 ## 1. Thông tin người nộp
 
-- Họ và tên: <!-- Điền -->
-- Mã học viên: <!-- Điền -->
-- Lớp: <!-- Điền -->
-- Bài đã chọn: <!-- Điền: "A · Keeply" / "B · Harbor Docs" / "C · Tổng đài AI đặt vé" / "D · tên sản phẩm của bạn" -->
+- Họ và tên: Đồng Văn Quyến
+- Mã học viên: 2A202603769
+- Lớp: K5 · Track 1
+- Bài đã chọn: B · Harbor Docs
 
 | Trạm | Ở đâu |
 |---|---|
@@ -114,6 +114,6 @@ Giờ tính từ lúc bắt đầu buổi. Giảng viên có thể xê dịch t�
 
 <!-- Viết ở Trạm 5, sau khi đã tô màu dashboard. Mỗi dòng một câu, có số. -->
 
-- Đèn bật trước: <!-- Điền: id và tên chỉ số, đang bao nhiêu, màu gì (XANH / VÀNG / ĐỎ / XÁM) -->
-- Luật chạy đầu tiên: <!-- Điền: "Luật N", vì số nào trong Khối 2 vượt ngưỡng nào -->
-- Tôi sẽ KHÔNG: <!-- Điền: việc bạn sẽ không làm dù đèn đỏ (vế KHÔNG THÌ của luật đó) -->
+- Đèn bật trước: L1 · XÁM, chưa có số đúng định nghĩa; proxy ký đến giao ban là 41 ngày trên 5 ca hoàn tất.
+- Luật chạy đầu tiên: Luật 5, vì gói K2 40 ghế dự phóng hoàn vốn 13,06 tháng, vượt mục tiêu 12 tháng.
+- Tôi sẽ KHÔNG: Giảm giá gói 40 ghế hoặc dùng gói 120 ghế để che một gói chưa đạt mục tiêu hoàn vốn.
